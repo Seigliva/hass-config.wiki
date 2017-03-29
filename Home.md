@@ -1,10 +1,8 @@
-Welcome to the hass-config wiki!
-
 Hassbian tillegg
 * Update - ok
 * MQTT - ok
 * Samba - ok
-* SSH handshake
+* SSH handshake - ok
 * Pi-Hole - ok
 * Hassctl - ok
 * Github - ok
