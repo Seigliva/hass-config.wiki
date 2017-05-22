@@ -3,7 +3,7 @@ Hass.io
 
 
 
-Hassbian tillegg
+Hassbian
 * Update - ok
 * MQTT - ok
 * Samba - ok
