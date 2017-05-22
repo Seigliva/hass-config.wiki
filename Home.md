@@ -1,3 +1,8 @@
+Hass.io
+
+
+
+
 Hassbian tillegg
 * Update - ok
 * MQTT - ok
